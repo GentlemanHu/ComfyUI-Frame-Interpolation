@@ -220,8 +220,8 @@ class RIFE_VFI:
                     frame1_batch,
                     timestep_tensor,
                     scale_list,
-                    fast_mode,
-                    ensemble,
+                    fastmode=fast_mode,
+                    ensemble=ensemble,
                 ).clamp(0, 1).detach()
 
                 # Copy each GPU result directly to its final FP32 CPU slot;

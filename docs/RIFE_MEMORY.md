@@ -90,5 +90,6 @@ performance and peak RAM on specific machines still require on-device tests.
 The fork's default branch has `.github/workflows/upstream-sync.yml` which
 merges from `Fannovel16/ComfyUI-Frame-Interpolation:main` on alternating UTC
 days (approximately 48h). This is a normal Git merge, never a force push.
-Conflicting upstream changes will **stop the workflow** for manual resolution
-rather than overwrite these fixes.
+The workflow runs the CPU-only RIFE regression suite before pushing a merge.
+Conflicting upstream changes or failed tests stop the workflow without pushing,
+so those changes require manual resolution rather than overwriting fork fixes.

@@ -52,7 +52,9 @@ class DummyNet(torch.nn.Module):
     def __init__(self, arch_ver):
         super().__init__()
 
-    def forward(self, img0, img1, timestep, *_):
+    def forward(
+        self, img0, img1, timestep, scale_list=None, *, fastmode=True, ensemble=False
+    ):
         return img0 * (1 - timestep) + img1 * timestep
 
 
