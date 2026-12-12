@@ -7,6 +7,7 @@ on:
       - 'tests/test_rife_memory.py'
       - 'tests/test_rife_fps_compat.py'
       - 'tests/test_rife_node_precedence.py'
+      - 'tests/test_rife_vfi_utils.py'
       - 'tests/check_rife_official_weights.py'
       - '.github/workflows/rife-memory-tests.yml'
   pull_request:
@@ -15,6 +16,7 @@ on:
       - 'tests/test_rife_memory.py'
       - 'tests/test_rife_fps_compat.py'
       - 'tests/test_rife_node_precedence.py'
+      - 'tests/test_rife_vfi_utils.py'
       - 'tests/check_rife_official_weights.py'
 
 permissions:
